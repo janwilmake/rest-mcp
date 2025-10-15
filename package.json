@@ -1,5 +1,9 @@
 {
   "name": "rest-mcp",
-  "version": "0.0.1",
-  "main": "mod.js"
+  "version": "0.0.3",
+  "main": "mod.js",
+  "files": [
+    "mod.js",
+    "README.md"
+  ]
 }
