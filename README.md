@@ -1,4 +1,6 @@
-This exposes your MCP over rest so you can easily use it in your APIs without painful RPC
+This exposes your MCP over rest so you can easily use it in your APIs without painful RPC.
+
+This could become a new proposed [MCP Transport](https://modelcontextprotocol.io/specification/draft/basic/transports#backwards-compatibility) that is able to expose a simplified subset of the full spec over simple GET REST requests.
 
 REST to MCP conversion rules:
 
